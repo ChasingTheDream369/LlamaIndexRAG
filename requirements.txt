@@ -1,0 +1,20 @@
+openai>=1.30.0
+
+# LlamaIndex
+llama-index-core>=0.10.0
+llama-index-llms-openai>=0.1.0
+llama-index-embeddings-openai>=0.1.0
+llama-index-readers-file>=0.1.0          # UnstructuredReader (partition_pdf hi_res)
+llama-index-retrievers-bm25>=0.1.0       # BM25Retriever for hybrid search
+llama-index-vector-stores-faiss>=0.1.0   # FAISS vector store
+
+# PDF parsing — same partition_pdf UnstructuredReader uses under the hood
+unstructured[pdf]>=0.13.0
+unstructured-inference>=0.7.0
+
+# FAISS — fast vector similarity, replaces default in-memory store
+faiss-cpu>=1.8.0
+
+pikepdf>=8.0.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
