@@ -1,4 +1,4 @@
-# multimodal-rag
+# LLamaIndex RAG
 
 A document Q&A pipeline that handles PDFs with text, images, and tables. PDFs are parsed with layout-aware extraction, visuals are captioned by a vision model, and everything is stored in a persistent FAISS index. Queries use hybrid retrieval (vector + BM25 with RRF) and return answers alongside the source image paths.
 
